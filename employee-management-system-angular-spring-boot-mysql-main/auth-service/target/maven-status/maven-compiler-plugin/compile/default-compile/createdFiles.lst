@@ -1,0 +1,6 @@
+com\example\auth\UserAccountRepository.class
+com\example\auth\UserAccount.class
+com\example\auth\AuthController$LoginRequest.class
+com\example\auth\AuthController$RegisterRequest.class
+com\example\auth\AuthController.class
+com\example\auth\AuthServiceApplication.class
